@@ -65,6 +65,20 @@ def PreservesStraight : Prop :=
   ∀ (L v dt : ℝ), 0 < L → 0 ≤ v → 0 < dt →
     ∀ s : State, Straight s → Straight (step L v dt s)
 
+theorem straight_after_step
+    (L v dt : ℝ)
+    (hL : 0 < L)
+    (hv : 0 ≤ v)
+    (hdt : 0 < dt)
+    (s : State)
+    (hs : Straight s) :
+    Straight (step L v dt s) := by
+    set st := step L v dt s with h_st
+    unfold step at *
+    simp_all
+
+
+
 end
 
 end Stanley

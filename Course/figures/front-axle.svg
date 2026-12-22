@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430"
+     role="img" aria-labelledby="title desc" xml:lang="ru">
+  <title id="title">Задняя и передняя оси по разные стороны линии A–B</title>
+  <desc id="desc">Линия направлена вправо, положительная ось Y вверх. Центр задней оси R на метр ниже линии. При базе 3 м и курсе π/6 центр передней оси F на полметра выше линии. Ошибка передней оси равна −0,5 м. Справа по ходу A–B ошибка положительна.</desc>
+  <defs>
+    <marker id="axis" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 12 6 0 12 3 6Z" fill="#273b52"/>
+    </marker>
+    <marker id="angle" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 9 4.5 0 9Z" fill="#a34e13"/>
+    </marker>
+  </defs>
+  <!-- Масштаб по обеим осям 152 пикселя на метр. -->
+  <rect width="900" height="430" rx="14" fill="#ffffff"/>
+  <path d="M78 185V20H875V185Z" fill="#eff9f7"/>
+  <path d="M78 185H875V409H78Z" fill="#f1f5fc"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#273b52">
+    <g stroke="#273b52" stroke-width="2.5" fill="none" marker-end="url(#axis)">
+      <path d="M78 409V23"/>
+      <path d="M35 185H861"/>
+    </g>
+    <g font-weight="bold">
+      <text x="29" y="40">+Y</text>
+      <text x="827" y="169">+X</text>
+      <text x="54" y="212">A</text>
+      <text x="784" y="212">B</text>
+    </g>
+    <circle cx="78" cy="185" r="4.5" fill="#273b52"/>
+    <circle cx="791" cy="185" r="4.5" fill="#273b52"/>
+    <text x="97" y="169">y = 0</text>
+    <g font-size="17">
+      <text x="120" y="64" fill="#176559">Слева по ходу A → B</text>
+      <text x="120" y="90" fill="#176559" font-weight="bold">Ошибка отрицательна</text>
+      <text x="589" y="334" fill="#36548b">Справа по ходу A → B</text>
+      <text x="589" y="360" fill="#36548b" font-weight="bold">Ошибка положительна</text>
+    </g>
+    <g fill="none" stroke-width="2" stroke-dasharray="6 5">
+      <path d="M206 185V337H435" stroke="#5373a7"/>
+      <path d="M600.908 185V109" stroke="#188473"/>
+    </g>
+    <path d="M206 197H218V185 M588.908 185V173H600.908" fill="none" stroke="#65798b" stroke-width="1.5"/>
+    <path d="M206 337 600.908 109" fill="none" stroke="#273b52" stroke-width="4.5"/>
+    <text transform="translate(330 243) rotate(-30)" font-size="20" font-weight="bold" text-anchor="middle">L = 3 м</text>
+    <path d="M287 337A81 81 0 0 0 277.519 298.972" stroke="#a34e13" fill="none" stroke-width="2.5" marker-end="url(#angle)"/>
+    <text x="300" y="315" fill="#934208" font-size="20">ψ = +π/6</text>
+    <g fill="#274f95">
+      <circle cx="206" cy="337" r="8" stroke="white" stroke-width="2.5"/>
+      <text x="134" y="378" font-size="20" font-weight="bold">R · Задняя ось</text>
+      <text x="99" y="266" font-size="19">y<tspan dy="5" font-size="14">R</tspan><tspan dy="-5" dx="5">= −1 м</tspan></text>
+    </g>
+    <g fill="#056b5c">
+      <circle cx="600.908" cy="109" r="8" stroke="white" stroke-width="2.5"/>
+      <text x="515" y="75" font-size="20" font-weight="bold">F · Передняя ось</text>
+      <text x="619" y="123" font-size="19">y<tspan dy="5" font-size="14">F</tspan><tspan dy="-5" dx="5">= +0,5 м</tspan></text>
+      <text x="619" y="155" font-size="19" font-weight="bold">e<tspan dy="5" font-size="14">F</tspan><tspan dy="-5" dx="5">= −0,5 м</tspan></text>
+    </g>
+  </g>
+</svg>
